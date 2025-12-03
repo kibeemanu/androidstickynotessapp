@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Sticky Notes</string>
+
+    <string name="default_web_client_id">
+        921172119336-kv3v0v8j5n0q8p0r3v9k9f0g1h2j3k4l.apps.googleusercontent.com
+    </string>
+</resources>

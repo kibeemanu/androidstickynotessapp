@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "921172119336",
+    "firebase_url": "https://mystickynotesapp-f9e5cfa4-default-rtdb.firebaseio.com",
+    "project_id": "mystickynotesapp-f9e5cfa4",
+    "storage_bucket": "mystickynotesapp-f9e5cfa4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:921172119336:android:87e40f8937b8f42c990a1d",
+        "android_client_info": {
+          "package_name": "com.example.mystickynotesapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "921172119336-ul39h9bdfjgsphp62bn9ja43em8ebdcv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.mystickynotesapp",
+            "certificate_hash": "1863ea577a6986c4ff980d50c9ae58c30ad3bc0f"
+          }
+        },
+        {
+          "client_id": "921172119336-tgs5bsq3d9249kan8ug6s65bpi6n08ll.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCv04Z7eenPRSduWEmL6VddK_aFMw5oaqQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "921172119336-tgs5bsq3d9249kan8ug6s65bpi6n08ll.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
